@@ -1,3 +1,2 @@
-Welcome to the simple wiki!
-
+### Welcome to the simple project!
 На этом проекте будут опробованы основные web-технологии в самом простом виде.
