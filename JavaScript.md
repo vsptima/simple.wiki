@@ -1,0 +1,3 @@
+* native javascript
+* jQuery
+* TypeScript
